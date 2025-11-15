@@ -88,7 +88,7 @@ Key features: - TYPE_APPLICATION_OVERLAY
 #### Clone Repository
 
 ``` bash
-git clone https://github.com/yourusername/volume-side-handle.git
+git clone https://github.com/bhowmickkrishnendu/SideVolumeController
 cd volume-side-handle
 ```
 
